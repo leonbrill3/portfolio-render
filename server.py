@@ -130,18 +130,18 @@ SCHWAB2_TBILLS = {}  # No fixed income
 SCHWAB2_CASH = {"USD": -914895}  # Cash & Cash Investments (margin) per 10.12.2026 Positions
 
 # ============== PORTFOLIO 4: MORGAN STANLEY ==============
-# Reconciled to Morgan Stanley holdings 10.09.2026 (Total Cost $392,120.58, MV $846,706.98)
+# Reconciled to Morgan Stanley holdings 12.02.2026 (Total Cost $377,030.58, Stocks MV $811,275.33, All MV $819,711.57)
 MS_HOLDINGS = {
     "MSFT": {"name": "Microsoft Corp", "qty": 500, "cost": 78555},
-    "AMZN": {"name": "Amazon.com Inc", "qty": 800, "cost": 99310},  # was 700 @ 76510
-    "VAL": {"name": "Valaris Ltd", "qty": 1800, "cost": 55800},
+    "AMZN": {"name": "Amazon.com Inc", "qty": 800, "cost": 99309.82},
+    "RIG": {"name": "Transocean Ltd", "qty": 27423, "cost": 55800},  # replaced Valaris (VAL) per 12.02.2026
     "NE": {"name": "Noble Corp", "qty": 3000, "cost": 59190},
-    "SNAP": {"name": "Snap Inc", "qty": 20000, "cost": 99230},
-    "AAL": {"name": "American Airlines", "qty": 2, "cost": 36},
+    "SNAP": {"name": "Snap Inc", "qty": 17000, "cost": 84140},  # was 20000 @ 99230 per 10.09.2026
+    "AAL": {"name": "American Airlines", "qty": 2, "cost": 35.76},
     # Lumine Group (LMGIF) no longer held per 10.09.2026.
 }
-# Note: PSTH and ESC Pershing Square are not publicly traded
-MS_CASH = {"USD": 3757}  # Cash/MMF/BDP total $3,756.69 per 10.09.2026
+# Note: PSTH (Pershing Square Tontine, 4166 sh) and ESC Pershing Square (2000 sh) are not publicly traded
+MS_CASH = {"USD": 8436}  # Cash/MMF/BDP total $8,436.24 per 12.02.2026
 
 # All portfolios config
 PORTFOLIOS = {
